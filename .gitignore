@@ -1,0 +1,39 @@
+# Build output
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# vcpkg local artifacts
+/vcpkg_installed/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.ilk
+*.pdb
+*.tlog
+*.lastbuildstate
+
+# Binaries
+*.exe
+*.dll
+*.dylib
+*.so
+*.lib
+*.obj
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
